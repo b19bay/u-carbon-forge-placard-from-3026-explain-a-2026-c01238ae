@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/b19bay/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/rank.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
 [![reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/b19bay/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/reward.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
 
-A single sentence of museum wall copy from the year 3026, telling future archaeologists what the 2026 remote control was: a slab of black plastic with forty-one buttons, only three of them ever pressed, that muted the screen from across the room and got lost twice a week in the furniture it commanded.
+One sentence of museum wall copy written in the year 3026, explaining the 2026 remote control to visitors who have never seen one: a black plastic slab with forty-one buttons, three of which its owner ever learned, that silenced the screen from the far side of the room and regularly disappeared into the very furniture it ruled. The tone is the flat voice of a museum label; the joke is in the object itself.
 
 ## Run it
 
